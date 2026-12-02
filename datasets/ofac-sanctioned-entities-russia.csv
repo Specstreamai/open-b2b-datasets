@@ -1,0 +1,51 @@
+OFAC ID,Name,Type,Country of address,Program tags,List,Listed,Vessel or aircraft type,Flag,Business activity,Target type,Source
+58879,First Financial and Technical Development Center,Entity,North Korea; Russia,DPRK3,SDN,2026-10-28,,,Financial and Insurance Activities,,https://sanctionslistservice.ofac.treas.gov/
+58626,A7 Network,Entity,Kyrgyzstan; Nigeria; Russia; Zimbabwe,TCO,SDN,2026-10-01,,,,Criminal Organization,https://sanctionslistservice.ofac.treas.gov/
+58226,Air Cargo Pro Limited,Entity,Russia,SDGT; IFSR,SDN,2026-07-30,,,,,https://sanctionslistservice.ofac.treas.gov/
+58126,Avratek OOO,Entity,Russia,NPWMD; IFSR,SDN,2026-07-15,,,,,https://sanctionslistservice.ofac.treas.gov/
+56991,Matrix LLC,Entity,Russia,CAATSA RUSSIA; CYBER4; PAIPA,SDN,2026-02-24,,,Computer programming activities,,https://sanctionslistservice.ofac.treas.gov/
+56304,Data Center Kirishi Limited Liability Company,Entity,Russia,CAATSA RUSSIA; CYBER4,SDN,2025-11-19,,,,,https://sanctionslistservice.ofac.treas.gov/
+56303,Media Land Technology Limited Liability Company,Entity,Russia,CAATSA RUSSIA; CYBER4,SDN,2025-11-19,,,,,https://sanctionslistservice.ofac.treas.gov/
+53997,"Media Land, LLC",Entity,Russia,CAATSA RUSSIA; CYBER4,SDN,2025-11-19,,,,,https://sanctionslistservice.ofac.treas.gov/
+53998,"Ml.cloud, LLC",Entity,China; Russia,CAATSA RUSSIA; CYBER4,SDN,2025-11-19,,,,,https://sanctionslistservice.ofac.treas.gov/
+53688,Aktsionernoe Obshchestvo Kuibyshevskii Neftepererabatyvayushchii Zavod,Entity,Russia,RUSSIA-EO14024,SDN,2025-10-22,,,,,https://sanctionslistservice.ofac.treas.gov/
+53714,AO Sibneftegaz,Entity,Russia,RUSSIA-EO14024,SDN,2025-10-22,,,,,https://sanctionslistservice.ofac.treas.gov/
+18274,CJSC Vankorneft,Entity,Russia,UKRAINE-EO13662; RUSSIA-EO14024,SDN + Non-SDN,2025-10-22,,,,,https://sanctionslistservice.ofac.treas.gov/
+53661,Joint Stock Company East Siberian Oil and Gas Company,Entity,Russia,RUSSIA-EO14024,SDN,2025-10-22,,,,,https://sanctionslistservice.ofac.treas.gov/
+53681,Joint Stock Company Grozneftegaz,Entity,Russia,RUSSIA-EO14024,SDN,2025-10-22,,,,,https://sanctionslistservice.ofac.treas.gov/
+53670,Joint Stock Company Rospan International,Entity,Russia,RUSSIA-EO14024,SDN,2025-10-22,,,,,https://sanctionslistservice.ofac.treas.gov/
+53657,Joint Stock Company Ryazan Oil Refinery Company,Entity,Russia,RUSSIA-EO14024,SDN,2025-10-22,,,,,https://sanctionslistservice.ofac.treas.gov/
+53682,Joint Stock Company Samaraneftegas,Entity,Russia,RUSSIA-EO14024,SDN,2025-10-22,,,,,https://sanctionslistservice.ofac.treas.gov/
+53695,JSC RN Nyaganneftegaz,Entity,Russia,RUSSIA-EO14024,SDN,2025-10-22,,,,,https://sanctionslistservice.ofac.treas.gov/
+53710,Kharampurneftegaz,Entity,Russia,RUSSIA-EO14024,SDN,2025-10-22,,,,,https://sanctionslistservice.ofac.treas.gov/
+53699,Limited Liability Company Bashneft Polus,Entity,Russia,RUSSIA-EO14024,SDN,2025-10-22,,,,,https://sanctionslistservice.ofac.treas.gov/
+53691,Limited Liability Company Kynsko Chaselskoe Neftegaz,Entity,Russia,RUSSIA-EO14024,SDN,2025-10-22,,,,,https://sanctionslistservice.ofac.treas.gov/
+53647,Limited Liability Company Lukoil Perm,Entity,Russia,RUSSIA-EO14024,SDN,2025-10-22,,,,,https://sanctionslistservice.ofac.treas.gov/
+53656,Limited Liability Company RN Krasnodarneftegaz,Entity,Russia,RUSSIA-EO14024,SDN,2025-10-22,,,,,https://sanctionslistservice.ofac.treas.gov/
+53680,Limited Liability Company RN Purneftegaz,Entity,Russia,RUSSIA-EO14024,SDN,2025-10-22,,,,,https://sanctionslistservice.ofac.treas.gov/
+53698,Limited Liability Company RN Tuapse Oil Refinery,Entity,Russia,RUSSIA-EO14024,SDN,2025-10-22,,,,,https://sanctionslistservice.ofac.treas.gov/
+53648,Lukoil Aik a Limited Liability Company,Entity,Russia,RUSSIA-EO14024,SDN,2025-10-22,,,,,https://sanctionslistservice.ofac.treas.gov/
+53649,Lukoil Kaliningradmorneft,Entity,Russia,RUSSIA-EO14024,SDN,2025-10-22,,,,,https://sanctionslistservice.ofac.treas.gov/
+17248,Lukoil Oao,Entity,Russia,UKRAINE-EO13662; RUSSIA-EO14024,SDN + Non-SDN,2025-10-22,,,,,https://sanctionslistservice.ofac.treas.gov/
+53650,Lukoil West Siberia Limited,Entity,Russia,RUSSIA-EO14024,SDN,2025-10-22,,,,,https://sanctionslistservice.ofac.treas.gov/
+18292,OJSC Achinsk Refinery,Entity,Russia,UKRAINE-EO13662; RUSSIA-EO14024,SDN + Non-SDN,2025-10-22,,,,,https://sanctionslistservice.ofac.treas.gov/
+18282,OJSC Novokuybyshev Refinery,Entity,Russia,UKRAINE-EO13662; RUSSIA-EO14024,SDN + Non-SDN,2025-10-22,,,,,https://sanctionslistservice.ofac.treas.gov/
+18267,OJSC Orenburgneft,Entity,Russia,UKRAINE-EO13662; RUSSIA-EO14024,SDN + Non-SDN,2025-10-22,,,,,https://sanctionslistservice.ofac.treas.gov/
+18269,OJSC Samotlorneftegaz,Entity,Russia,UKRAINE-EO13662; RUSSIA-EO14024,SDN + Non-SDN,2025-10-22,,,,,https://sanctionslistservice.ofac.treas.gov/
+18290,OJSC Syzran Refinery,Entity,Russia,UKRAINE-EO13662; RUSSIA-EO14024,SDN + Non-SDN,2025-10-22,,,,,https://sanctionslistservice.ofac.treas.gov/
+17022,Open Joint-Stock Company Rosneft Oil Company,Entity,Russia,UKRAINE-EO13662; RUSSIA-EO14024,SDN + Non-SDN,2025-10-22,,,,,https://sanctionslistservice.ofac.treas.gov/
+18271,PJSC Verkhnechonskneftegaz,Entity,Russia,UKRAINE-EO13662; RUSSIA-EO14024,SDN + Non-SDN,2025-10-22,,,,,https://sanctionslistservice.ofac.treas.gov/
+53694,Public Joint Stock Company Saratov Oil Refinery,Entity,Russia,RUSSIA-EO14024,SDN,2025-10-22,,,,,https://sanctionslistservice.ofac.treas.gov/
+53706,Publichnoe Aktsionernoe Obschestvo Udmurtneft Imeni Vi Kudinova,Entity,Russia,RUSSIA-EO14024,SDN,2025-10-22,,,,,https://sanctionslistservice.ofac.treas.gov/
+18284,RN Komsomolskiy Refinery LLC,Entity,Russia,UKRAINE-EO13662; RUSSIA-EO14024,SDN + Non-SDN,2025-10-22,,,,,https://sanctionslistservice.ofac.treas.gov/
+18276,Rn-Yuganskneftegaz LLC,Entity,Russia,UKRAINE-EO13662; RUSSIA-EO14024,SDN + Non-SDN,2025-10-22,,,,,https://sanctionslistservice.ofac.treas.gov/
+53653,Russian Innovation Fuel and Energy Company,Entity,Russia,RUSSIA-EO14024,SDN,2025-10-22,,,,,https://sanctionslistservice.ofac.treas.gov/
+53708,Taas Yuryakh Neftegazodobycha LLC,Entity,Russia,RUSSIA-EO14024,SDN,2025-10-22,,,,,https://sanctionslistservice.ofac.treas.gov/
+53652,Uraloil,Entity,Russia,RUSSIA-EO14024,SDN,2025-10-22,,,,,https://sanctionslistservice.ofac.treas.gov/
+54630,A7 Agent Limited Liability Company,Entity,Russia,CYBER4,SDN,2025-08-14,,,"Other financial service activities, except insurance and pension funding activities, n.e.c",,https://sanctionslistservice.ofac.treas.gov/
+54628,A7 Limited Liability Company,Entity,Russia,CYBER4,SDN,2025-08-14,,,"Other financial service activities, except insurance and pension funding activities, n.e.c",,https://sanctionslistservice.ofac.treas.gov/
+54629,A71 Limited Liability Company,Entity,Russia,CYBER4,SDN,2025-08-14,,,"Other financial service activities, except insurance and pension funding activities, n.e.c",,https://sanctionslistservice.ofac.treas.gov/
+53080,Exved,Entity,Russia,CYBER4,SDN,2025-08-14,,,Financial and Insurance Activities,,https://sanctionslistservice.ofac.treas.gov/
+55045,Grinex,Entity,Kyrgyzstan; Russia,CYBER4,SDN,2025-08-14,,,Financial and Insurance Activities,,https://sanctionslistservice.ofac.treas.gov/
+53079,Independent Decentralized Finance Smartbank and Ecosystem,Entity,Russia,CYBER4,SDN,2025-08-14,,,Financial and Insurance Activities,,https://sanctionslistservice.ofac.treas.gov/
+53820,Asatryan Limited Liability Company,Entity,Russia,DPRK3,SDN,2025-07-08,,,,,https://sanctionslistservice.ofac.treas.gov/
